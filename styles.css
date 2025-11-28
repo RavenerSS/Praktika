@@ -1,0 +1,338 @@
+:root {
+    --primary: #2a9d8f;
+    --secondary: #e9c46a;
+    --success: #2a9d8f;
+    --info: #457b9d;
+    --warning: #f4a261;
+    --danger: #e76f51;
+    --light: #f8f9fa;
+    --dark: #264653;
+    --accent: #e76f51;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #264653;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  /* Basic navigation styles */
+  .navbar {
+    background: linear-gradient(135deg, var(--dark) 0%, var(--primary) 100%);
+  }
+  
+  .nav-link {
+    color: rgba(255,255,255,0.9) !important;
+    font-weight: 500;
+  }
+  
+  .nav-link:hover {
+    color: var(--secondary) !important;
+  }
+  
+  .nav-link.active {
+    color: var(--secondary) !important;
+  }
+  
+  /* Basic card styles */
+  .pet-card {
+    transition: all 0.3s;
+  }
+  
+  .pet-card:hover {
+    transform: translateY(-2px);
+  }
+  
+  .pet-card img {
+    height: 200px;
+    object-fit: cover;
+  }
+  
+  /* Basic button styles */
+  .btn-primary {
+    background: var(--primary);
+    border: none;
+  }
+  
+  .btn-primary:hover {
+    background: var(--dark);
+  }
+  
+  /* Subscription section */
+  .subscription-section {
+    background: linear-gradient(135deg, var(--dark) 0%, var(--primary) 100%);
+    color: white;
+  }
+  
+  /* Footer */
+  footer {
+    background: var(--dark);
+    color: white;
+  }
+  
+  /* Notifications */
+  .notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1050;
+    min-width: 300px;
+  }
+  
+  /* Search suggestions */
+  .search-suggestions {
+    position: absolute;
+    z-index: 1000;
+    width: 100%;
+    background: white;
+    border: 1px solid #dee2e6;
+    border-top: none;
+    border-radius: 0 0 5px 5px;
+    max-height: 200px;
+    overflow-y: auto;
+  }
+  
+  /* Section titles */
+  .section-title {
+    position: relative;
+    margin-bottom: 2rem;
+    padding-bottom: 0.5rem;
+  }
+  
+  .section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background: var(--primary);
+    border-radius: 3px;
+  }
+  
+  /* Call to action section */
+  .cta-section {
+    background: linear-gradient(135deg, var(--secondary) 0%, var(--warning) 100%);
+    color: var(--dark);
+  }
+  
+  /* Стили для логотипа */
+  .navbar-brand img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--secondary);
+    padding: 3px;
+    background: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+  
+  /* Стили для карусели */
+  .hero-slider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 2.5rem auto 2rem;
+    max-width: 600px;
+    position: relative;
+    padding-top: 30px;
+  }
+  
+  .hero-slider::before {
+    content: "Помогаем воссоединить питомцев с хозяевами";
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--primary);
+    text-align: center;
+    background: transparent;
+    padding: 8px 0;
+    border-radius: 0;
+    box-shadow: none;
+    border: none;
+    white-space: nowrap;
+    z-index: 10;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  #petsCarousel {
+    width: 500px;
+    height: 500px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+    border: none;
+    background: transparent;
+  }
+  
+  .carousel-image {
+    width: 500px;
+    height: 500px;
+    object-fit: cover;
+    object-position: center;
+    margin: 0;
+    display: block;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+    border: none;
+  }
+  
+  .carousel-image:hover {
+    transform: scale(1.03);
+  }
+  
+  .carousel-inner {
+    padding: 0;
+    text-align: center;
+  }
+  
+  .carousel-item {
+    text-align: center;
+  }
+  
+  .carousel-caption {
+    background: rgba(38, 70, 83, 0.8);
+    padding: 0.5rem;
+    border-radius: 4px;
+    bottom: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 280px;
+  }
+  
+  .carousel-title {
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 0.3rem;
+    color: var(--secondary);
+  }
+  
+  .carousel-text {
+    font-size: 0.8rem;
+    margin-bottom: 0;
+    color: white;
+  }
+  
+  .carousel-control-prev,
+  .carousel-control-next {
+    width: 25px;
+    height: 25px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(42, 157, 143, 0.7);
+    border-radius: 50%;
+    opacity: 0.7;
+  }
+  
+  .carousel-control-prev {
+    left: 10px;
+  }
+  
+  .carousel-control-next {
+    right: 10px;
+  }
+  
+  .carousel-control-prev-icon,
+  .carousel-control-next-icon {
+    background-size: 10px 10px;
+  }
+  
+  .carousel-indicators {
+    bottom: -25px;
+    margin: 0;
+  }
+  
+  .carousel-indicators button {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    margin: 0 2px;
+  }
+  
+  /* Стили для полей регистрации */
+  .registration-fields {
+    display: none;
+    transition: all 0.3s ease;
+  }
+  
+  #register-checkbox:checked ~ .registration-fields {
+    display: block;
+  }
+  
+  .form-text.error {
+    color: var(--danger);
+  }
+  
+  .form-text.success {
+    color: var(--success);
+  }
+  
+  /* Стили для детальной страницы животного */
+  .pet-detail-image {
+    height: 400px;
+    object-fit: cover;
+    width: 100%;
+    border-radius: 10px;
+  }
+  
+  .pet-info-card {
+    border-left: 4px solid var(--primary);
+  }
+  
+  @media (max-width: 768px) {
+    .hero-slider::before {
+      font-size: 1rem;
+      top: -40px;
+      padding: 8px 16px;
+      white-space: normal;
+      max-width: 300px;
+    }
+    
+    .hero-slider {
+      max-width: 100%;
+      padding: 0 15px;
+    }
+    
+    #petsCarousel {
+      width: 100%;
+      max-width: 400px;
+      height: 400px;
+    }
+    
+    .carousel-image {
+      width: 392px;
+      height: 392px;
+    }
+    
+    .carousel-caption {
+      width: 100%;
+      max-width: 350px;
+    }
+    
+    .carousel-control-prev,
+    .carousel-control-next {
+      top: 200px;
+    }
+    
+    .carousel-control-prev {
+      left: 10px;
+    }
+    
+    .carousel-control-next {
+      right: 10px;
+    }
+    
+    .pet-detail-image {
+      height: 300px;
+    }
+  }

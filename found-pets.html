@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GET PET BACK - Найденные животные</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Навигация -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center fw-bold" href="index.html">
+          <img src="images.png" class="me-2 rounded" alt="logo">
+          GET PET BACK
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="search.html"><i class="fas fa-search me-1"></i> Поиск</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="found-pets.html"><i class="fas fa-paw me-1"></i> Найденные животные</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="profile.html"><i class="fas fa-user me-1"></i> Личный кабинет</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="add-pet.html"><i class="fas fa-plus-circle me-1"></i> Добавить объявление</a>
+            </li>
+          </ul>
+          <div class="d-flex align-items-center">
+            <a class="nav-link" href="login.html"><i class="fas fa-sign-in-alt me-1"></i> Войти</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container mt-5">
+      <h2 class="section-title">Найденные животные</h2>
+      <p class="lead mb-4">Помогите этим животным найти своих хозяев. Если вы узнали своего питомца, свяжитесь с нами.</p>
+      
+      <div class="row">
+        <div class="col-md-6 mb-4">
+          <div class="card pet-card shadow border-0 h-100">
+            <img src="cc.jpg" class="card-img-top" alt="Найденная кошка Снежок" style="height: 300px; object-fit: cover; width: 100%;">
+            <div class="card-body">
+              <h5 class="card-title">Снежок</h5>
+              <p class="card-text"><strong>Кошка</strong></p>
+              <p class="card-text small text-muted">Найдена белая кошка с голубыми глазами в Центральном районе. Очень нежная и ласковая, приучена к туалету. Найдена 18.06.2025.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="badge bg-primary">Центральный район</span>
+                <small class="text-muted">Найдено 18.06.2025</small>
+              </div>
+              <div class="mt-3">
+                <a href="pet-detail.html" class="btn btn-primary btn-sm">
+                  <i class="fas fa-info-circle me-1"></i> Подробнее
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 mb-4">
+          <div class="card pet-card shadow border-0 h-100">
+            <img src="zz.jpg" class="card-img-top" alt="Найденный кот Рыжик" style="height: 300px; object-fit: cover; width: 100%;">
+            <div class="card-body">
+              <h5 class="card-title">Рыжик</h5>
+              <p class="card-text"><strong>Кот</strong></p>
+              <p class="card-text small text-muted">Найден рыжий кот с зелеными глазами в Василеостровском районе. Очень игривый и дружелюбный, любит внимание. Найден 20.06.2025.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="badge bg-primary">Василеостровский район</span>
+                <small class="text-muted">Найдено 20.06.2025</small>
+              </div>
+              <div class="mt-3">
+                <a href="pet-detail.html" class="btn btn-primary btn-sm">
+                  <i class="fas fa-info-circle me-1"></i> Подробнее
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Дополнительная информация -->
+      <div class="row mt-5">
+        <div class="col-12">
+          <div class="card shadow border-0">
+            <div class="card-body">
+              <h5 class="card-title">Что делать, если вы нашли животное?</h5>
+              <ol class="mt-3">
+                <li>Обеспечьте животному безопасность и временный приют</li>
+                <li>Проверьте, есть ли у животного ошейник с контактами хозяина</li>
+                <li>Обратитесь в ближайшую ветеринарную клинику для проверки чипа</li>
+                <li>Разместите объявление на нашем сервисе</li>
+                <li>Сообщите в местные приюты для животных</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Футер -->
+  <footer class="mt-5">
+    <!-- Тот же футер что и в index.html -->
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
